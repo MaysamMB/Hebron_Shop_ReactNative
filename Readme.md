@@ -31,10 +31,8 @@ A modern mobile shopping app built with React Native and Expo. Features a produc
 ├── context/
 │   └── CartContext.jsx           # Cart context (createContext + default values)
 ├── screens/
-│   ├── HomeScreen/
-│   │   └── index.js              # Product listing screen
-│   └── DetailsScreen/
-│       └── App.js                # Cart / checkout screen
+│   ├── HomeScreen.jsx            # Product listing screen
+│   └── DetailsScreen.jsx         # Cart / checkout screen
 └── components/
     └── Card.jsx                  # ProductCard component
 ```
@@ -91,10 +89,10 @@ Defines the shape of the cart context with default values — `cartItems`, `addT
 ### App.js (Root)
 Wraps the entire app in `CartContext.Provider` and sets up the stack navigator with two screens: `Home` and `Cart`. Manages all cart logic here using `useState` — adding, removing, and clearing items.
 
-### Home Screen (`screens/HomeScreen/index.js`)
+### Home Screen (`screens/HomeScreen.jsx`)
 Reads `cartItems` and `addToCart` from context. Renders a header with a live cart badge, a "Special Deals" banner, and a scrollable product list using `ProductCard`.
 
-### Cart Screen (`screens/DetailsScreen/App.js`)
+### Cart Screen (`screens/DetailsScreen.jsx`)
 Reads `cartItems`, `totalPrice`, `clearCart`, and `removeFromCart` from context. Shows each item with its quantity and subtotal. Footer displays total price with Clear Cart and Checkout buttons.
 
 ### ProductCard (`components/Card.jsx`)
@@ -114,7 +112,7 @@ Reusable card component that receives a `product` object and an `onAddToCart` ca
 
 ---
 
-##  Notes
+## Possible improvements
 
 - Product data is hardcoded in `HomeScreen` — can be moved to a separate `data/products.js` file for cleaner code.
 - `totalPrice` is not rounded — consider using `.toFixed(2)` when displaying it in the cart screen.
@@ -127,8 +125,3 @@ Reusable card component that receives a `product` object and an `onAddToCart` ca
 Flutter & Frontend Developer  
 [GitHub](https://github.com/MaysamMB) · [LinkedIn](https://www.linkedin.com/in/maysam-baradiya-589757347/)
 
----
-
-##  License
-
-This project is open source and available under the [MIT License](LICENSE).
