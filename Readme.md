@@ -39,7 +39,6 @@ A modern mobile shopping app built with React Native and Expo. Features a produc
     └── Card.jsx                  # ProductCard component
 ```
 
-> Note: rename files to match this structure before pushing to GitHub (see note below).
 
 ---
 
@@ -56,8 +55,8 @@ A modern mobile shopping app built with React Native and Expo. Features a produc
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-username/hebron-shop.git
-   cd hebron-shop
+   git clone https://github.com/MaysamMB/Hebron_Shop_ReactNative.git
+   cd Hebron_Shop_ReactNative
    ```
 
 2. **Install dependencies**
@@ -117,7 +116,6 @@ Reusable card component that receives a `product` object and an `onAddToCart` ca
 
 ##  Notes
 
-- The uploaded files have mixed names (`App.js` used for `DetailsScreen`, `Card.jsx` used for `App.js`). Rename them to match the structure above before pushing.
 - Product data is hardcoded in `HomeScreen` — can be moved to a separate `data/products.js` file for cleaner code.
 - `totalPrice` is not rounded — consider using `.toFixed(2)` when displaying it in the cart screen.
 
@@ -125,8 +123,8 @@ Reusable card component that receives a `product` object and an `onAddToCart` ca
 
 ## Author
 
-**Maysam Bradiya**  
-Junior Frontend & Mobile Developer  
+**Maysam Baradiya**  
+Flutter & Frontend Developer  
 [GitHub](https://github.com/MaysamMB) · [LinkedIn](https://www.linkedin.com/in/maysam-baradiya-589757347/)
 
 ---
